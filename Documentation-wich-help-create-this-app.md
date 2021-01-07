@@ -1,0 +1,1 @@
+- [How to add chars to ionic app](https://medium.com/enappd/google-charts-in-ionic-4-apps-and-pwa-db237468bd2c)
