@@ -2,3 +2,4 @@
 - [MySQL sequelize](https://www.npmjs.com/package/sequelize)
 - [Quick Start sequelize](http://zetcode.com/javascript/sequelize/)
 - [Quick start with associate](https://gist.github.com/thgaskell/e4decde53572664b182e)
+- [Swagger for express](https://www.npmjs.com/package/swagger-ui-express)
