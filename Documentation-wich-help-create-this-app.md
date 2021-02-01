@@ -6,3 +6,4 @@
 - [Plining Push On Ionic and server](https://medium.com/@ankushaggarwal/push-notifications-in-ionic-2-658461108c59)
 - [Push Ionic and Node JS](https://github.com/benrondeau/Ionic-Push-Notification-NodeJS-Server)
 - [Ionic Cordova Notification](https://enappd.com/blog/local-notifications-in-ionic-5-capacitor/132/)
+- [Ionic charts](https://enappd.com/blog/charts-in-ionic-4-apps-and-pwa-part-1/52/)
