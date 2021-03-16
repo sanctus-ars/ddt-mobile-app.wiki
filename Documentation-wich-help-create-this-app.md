@@ -7,3 +7,4 @@
 - [Push Ionic and Node JS](https://github.com/benrondeau/Ionic-Push-Notification-NodeJS-Server)
 - [Ionic Cordova Notification](https://enappd.com/blog/local-notifications-in-ionic-5-capacitor/132/)
 - [Ionic charts](https://enappd.com/blog/charts-in-ionic-4-apps-and-pwa-part-1/52/)
+- [Ionic LocalStorage 5MB](https://ionicframework.com/docs/angular/storage)
