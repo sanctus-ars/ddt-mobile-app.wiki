@@ -1,0 +1,1 @@
+![Weight Norm](https://stoneforest.ru/wp-content/uploads/2017/07/maksimalno-dopustimiy-ves-cheloveka.jpg)
